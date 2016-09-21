@@ -10,3 +10,6 @@ example:1. http://www.valleytalk.org/rss. wget can download the content correctl
 
 http://dtrace.org/blogs/brendan/
 
+https://bartoszmilewski.com/feed/
+
+anything actually working ????
